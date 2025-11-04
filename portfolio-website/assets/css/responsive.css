@@ -1,0 +1,48 @@
+/portfolio-website/portfolio-website/assets/css/responsive.css
+
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    .project-card {
+        flex-direction: column;
+        margin: 10px 0;
+    }
+
+    .project-card h3 {
+        font-size: 1.5em;
+    }
+
+    .contact-info {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    nav a {
+        padding: 10px;
+        font-size: 1.2em;
+    }
+
+    .project-card {
+        padding: 15px;
+    }
+
+    .contact-info a {
+        display: block;
+        margin: 5px 0;
+    }
+}
